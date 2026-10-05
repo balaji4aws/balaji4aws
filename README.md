@@ -18,79 +18,43 @@ Here are some ideas to get you started:
 
 # Hi, I'm Venky 👋
 
-**Business Intelligence Engineer 2 @ Amazon**
+**Business Intelligence Engineer II @ Amazon**
 
-I build data products, decision systems, and scalable analytics that help businesses make better decisions.
-
-My work sits at the intersection of Business Intelligence, Data Engineering, AWS, and AI, with a focus on solving complex business problems through data-driven engineering.
-
----
-
-## What I'm Working On
-
-- Building scalable decision systems
-- Applying AI to business intelligence workflows
-- Expanding cloud-native data engineering skills on AWS
-- Developing engineering projects and technical articles
-- Growing toward Senior Business Intelligence Engineer (L6)
-
----
-
-## Areas of Focus
-
-- 📊 Business Intelligence
-- 🧠 Decision Systems
-- 🏗 Data Products
-- ☁️ AWS Cloud
-- 🤖 AI-enabled Analytics
-- 📈 Analytics Engineering
-- 🚚 Supply Chain Analytics
-- 🛒 B2B Marketplace Analytics
-
----
-
-## Engineering Philosophy
+I build data products and decision systems that help businesses act on their data — not just report it. My work sits at the intersection of **Business Intelligence, Data Engineering, AWS, and AI**, and it starts with the business problem, not the technology.
 
 > **Technology is only valuable when it helps people make better decisions.**
 
-I believe the best engineering starts with understanding the business problem—not with choosing a technology.
+---
 
-Whether the solution involves Business Intelligence, Data Engineering, AWS, or AI, my goal is always to build mechanisms that scale, simplify decision-making, and create measurable business impact.
+## 🔨 Things I've Built
+
+### 🌶️ [spice-vizcon](https://github.com/balaji4aws/spice-vizcon) — a data story you can trust
+An interactive data product on 28 years of UN food data (45,000 rows, 198 countries): where the world's spices are *grown* vs. where they're *eaten* — they almost never match.
+
+The interesting part isn't the finding — it's the engineering that makes the numbers **provably trustworthy**:
+- **One pipeline owns every number.** The app only reads results; it never does its own maths, so the text and the charts can't quietly disagree.
+- **61 claims verified independently.** A separate script recomputes every figure from the raw data; CI fails the build if anything drifts.
+- **An honest hallucination log** — every judgement call, and where the analysis could be wrong.
+
+**[▶️ Open the live app](https://spice-vizcon.streamlit.app)** · `Python` `Streamlit` `pandas` `Plotly` · MIT licensed
+
+*More projects landing on my [portfolio site](https://balaji4aws.github.io) and here.*
 
 ---
 
-## Current Learning Journey
+## What I Work On
 
-I'm continuously investing in:
+Data products · Decision systems · AI-enabled analytics · Cloud-native data engineering on AWS (Redshift, S3, Glue, QuickSight) · B2B marketplace & supply-chain analytics
 
-- Advanced AWS services
-- AI for enterprise applications
-- Modern data engineering practices
-- System design
-- Business strategy through data
+I'm most interested in the shift happening in BI right now: moving from *reporting what happened* to systems where **AI does the analysis and connects the number to the decision and the action.**
 
 ---
 
-## Featured Projects
+## 📫 Connect
 
-🚧 Coming soon
+🌐 [balaji4aws.github.io](https://balaji4aws.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/balaji4aws) · 📧 balaji4aws@gmail.com
 
-Projects will demonstrate real-world approaches to:
-
-- Business Intelligence
-- Decision Systems
-- Data Products
-- Supply Chain Analytics
-- AI-powered business applications
-- Cloud-native engineering
-
----
-
-## Connect with me
-
-🌐 Website: https://balaji4aws.github.io
-
-💼 LinkedIn: https://www.linkedin.com/in/balaji4aws
+⭐ Thanks for stopping by.
 
 📧 Email: balaji4aws@gmail.com
 
