@@ -1,20 +1,3 @@
-
-<!--
-## Hi there 👋
-
-**balaji4aws/balaji4aws** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 # Hi, I'm Venky 👋
 
 **Business Intelligence Engineer II @ Amazon**
@@ -58,10 +41,3 @@ I'm most interested in the shift happening in BI right now: from *reporting what
 ## 📫 Connect
 
 🌐 [Portfolio](https://balaji4aws.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/balaji4aws) · 📧 balaji4aws@gmail.com
-
-⭐ Thanks for stopping by.
-💻 GitHub: https://github.com/balaji4aws
-
----
-
-⭐ Thanks for visiting my profile!
