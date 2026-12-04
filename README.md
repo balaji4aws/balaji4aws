@@ -15,12 +15,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
 # Hi, I'm Venky 👋
 
 **Business Intelligence Engineer II @ Amazon**
 
-I build data products and decision systems that help businesses act on their data — not just report it. My work sits at the intersection of **Business Intelligence, Data Engineering, AWS, and AI**, and it starts with the business problem, not the technology.
+I build data products and AI agents that help businesses act on their data, not just report it. My work spans **cloud data engineering on AWS, analytics and data science, and agentic AI**, and it starts with the business problem, not the technology.
 
 > **Technology is only valuable when it helps people make better decisions.**
 
@@ -28,36 +27,39 @@ I build data products and decision systems that help businesses act on their dat
 
 ## 🔨 Things I've Built
 
-### 🌶️ [spice-vizcon](https://github.com/balaji4aws/spice-vizcon) — a data story you can trust
-An interactive data product on 28 years of UN food data (45,000 rows, 198 countries): where the world's spices are *grown* vs. where they're *eaten* — they almost never match.
+### 🌶️ [spice-vizcon](https://github.com/balaji4aws/spice-vizcon) -- a data story you can trust
+An interactive data product on 28 years of UN food data (45,000 rows, 198 countries): where the world's spices are *grown* vs. where they're *eaten*. They almost never match.
 
-The interesting part isn't the finding — it's the engineering that makes the numbers **provably trustworthy**:
-- **One pipeline owns every number.** The app only reads results; it never does its own maths, so the text and the charts can't quietly disagree.
-- **61 claims verified independently.** A separate script recomputes every figure from the raw data; CI fails the build if anything drifts.
-- **An honest hallucination log** — every judgement call, and where the analysis could be wrong.
+The interesting part is the engineering that makes the numbers **provably trustworthy**:
+- **One pipeline owns every number.** The app only reads results, so the text and the charts can't quietly disagree.
+- **61 claims verified independently.** A separate script recomputes every figure from the raw data, and CI fails the build if anything drifts.
+- **An honest log of judgement calls** and where the analysis could be wrong.
 
 **[▶️ Open the live app](https://spice-vizcon.streamlit.app)** · `Python` `Streamlit` `pandas` `Plotly` · MIT licensed
 
-*More projects landing on my [portfolio site](https://balaji4aws.github.io) and here.*
+### 🚧 Next: an agentic analytics build
+An agent that takes a business question, writes and checks the SQL, and returns a decision-ready answer. Write-up and code will land here.
 
 ---
 
 ## What I Work On
 
-Data products · Decision systems · AI-enabled analytics · Cloud-native data engineering on AWS (Redshift, S3, Glue, QuickSight) · B2B marketplace & supply-chain analytics
+| Area | Focus |
+|---|---|
+| **Data products and BI** | Trustworthy metrics, dashboards, verified numbers |
+| **Cloud data engineering** | AWS: Redshift, S3, Glue, QuickSight |
+| **Data science** | Validating claims, finding what moves a metric |
+| **Agentic AI** | Agents that run the analysis and connect the number to the decision |
 
-I'm most interested in the shift happening in BI right now: moving from *reporting what happened* to systems where **AI does the analysis and connects the number to the decision and the action.**
+I'm most interested in the shift happening in BI right now: from *reporting what happened* to systems where **AI does the analysis and connects the number to the decision and the action.**
 
 ---
 
 ## 📫 Connect
 
-🌐 [balaji4aws.github.io](https://balaji4aws.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/balaji4aws) · 📧 balaji4aws@gmail.com
+🌐 [Portfolio](https://balaji4aws.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/balaji4aws) · 📧 balaji4aws@gmail.com
 
 ⭐ Thanks for stopping by.
-
-📧 Email: balaji4aws@gmail.com
-
 💻 GitHub: https://github.com/balaji4aws
 
 ---
